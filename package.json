@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "dev": "tailwindcss -i ./style.css -o ./output.css --watch",
+    "server": "json-server --watch db.json --port 3000",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -19,6 +21,7 @@
   "description": "",
   "dependencies": {
     "@tailwindcss/cli": "^4.1.18",
+    "json-server": "^1.0.0-beta.5",
     "tailwindcss": "^4.1.18"
   }
 }
