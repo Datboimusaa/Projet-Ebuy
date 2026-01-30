@@ -1,3 +1,139 @@
 {
-  "produits": []
+  "produits": [
+    {
+      "id": "c784001d-1b0b-4d76-b3ae-6636ba9c3863",
+      "nom": "flexbox",
+      "prix": "3000",
+      "image": "C:\\fakepath\\carteidentite1.jpg",
+      "stock": "3000",
+      "categorie": "robe",
+      "description": "sslsllsslsslsslsllsslsslsslsllsslsslsslsllsslsslsslsllsslssl"
+    },
+    {
+      "id": "846f483c-3448-4b50-9301-abd5923beb57",
+      "nom": "ddllld",
+      "prix": "330003",
+      "image": "C:\\fakepath\\carteidentite.jpg",
+      "stock": "00303030",
+      "categorie": "ddlddll",
+      "description": "ddddllslslddddllslslddddllslslddddllslslddddllslslddddllslslddddllslslv"
+    },
+    {
+      "id": "e30c6792-486e-48f3-97f1-4ed2e11a72ad",
+      "nom": "djdjdjjd",
+      "prix": "440040",
+      "image": "C:\\fakepath\\diplome bac.jpg",
+      "stock": "0000303",
+      "categorie": "babab",
+      "description": "ddldllldddldllldddldllldddldllldddldllldddldllld"
+    },
+    {
+      "id": "d3c249cf-37a5-4fc8-8ff3-2ff85e571d29",
+      "nom": "ppppp",
+      "prix": "1000",
+      "image": "C:\\fakepath\\diplome bac.jpg",
+      "stock": "10000",
+      "categorie": "categorie",
+      "description": "vdddddddaddddaddddaddddaddddadddda"
+    },
+    {
+      "id": "ea87ce04-e9ac-4493-bc49-9252331207fe",
+      "nom": "lllll",
+      "prix": "33000",
+      "image": "C:\\fakepath\\carteidentite.jpg",
+      "stock": "30000",
+      "categorie": "dddd",
+      "description": "100000"
+    },
+    {
+      "id": "afb685ff-1146-47c0-9950-ac217ff7ee2e",
+      "nom": "dndndddndm",
+      "prix": "3000",
+      "image": "C:\\fakepath\\carteidentite1.jpg",
+      "stock": "40000",
+      "categorie": "500000",
+      "description": "dddoooddododood"
+    },
+    {
+      "id": "576e4697-30cf-4d1e-9b44-06ef2b69b676",
+      "nom": "kdkdkkd",
+      "prix": "30000",
+      "image": "C:\\fakepath\\carteidentite1.jpg",
+      "stock": "40000",
+      "categorie": "3000",
+      "description": "lldldldldldllldldldldldllldldldldldllldldldldldllldldldldldllldldldldldl"
+    },
+    {
+      "id": "d0fceb0c-80ef-4c36-aaa2-2436d57e2e31",
+      "nom": "lllll",
+      "prix": "2",
+      "image": "C:\\fakepath\\carteidentite.jpg",
+      "stock": "22000",
+      "categorie": "4000",
+      "description": "5555005"
+    },
+    {
+      "id": "f005925a-8686-4c3b-9f6a-68d56f261d07",
+      "nom": "ldldlldl",
+      "prix": "100",
+      "image": "C:\\fakepath\\carteidentite.jpg",
+      "stock": "10",
+      "categorie": "ssls",
+      "description": "lsslls"
+    },
+    {
+      "id": "25b786f2-6881-408e-a254-38360bbe0109",
+      "nom": "lllddll",
+      "prix": "1000",
+      "image": "C:\\fakepath\\carteidentite1.jpg",
+      "stock": "1000",
+      "categorie": "ldlld",
+      "description": "lddldlldld"
+    },
+    {
+      "id": "041f38da-c2e1-4acd-8598-1a899d425388",
+      "nom": "dddd",
+      "prix": "1111",
+      "image": "C:\\fakepath\\CV babader.pdf",
+      "stock": "10000",
+      "categorie": "cccc",
+      "description": "lllldldl"
+    },
+    {
+      "id": "92daf41b-9f30-4698-b13d-3cbfd731db48",
+      "nom": "llddldl",
+      "prix": "3333",
+      "image": "C:\\fakepath\\carteidentite.jpg",
+      "stock": "000",
+      "categorie": "dldld",
+      "description": "ldlddl"
+    },
+    {
+      "id": "ddf1cd49-a270-47f6-9eff-7621830223b6",
+      "nom": "vvv",
+      "prix": "000",
+      "image": "C:\\fakepath\\carteidentite1.jpg",
+      "stock": "00",
+      "categorie": "vvv",
+      "description": "vvv"
+    },
+    {
+      "id": "c9162f38-a4e3-4e1d-acaa-1af64406646e",
+      "nom": "vvv",
+      "prix": "4",
+      "image": "C:\\fakepath\\carteidentite1.jpg",
+      "stock": "33",
+      "categorie": "vvv",
+      "description": "vvvvvv"
+    },
+    {
+      "id": "0d68f910-eda2-4fef-a5b1-3454771bc38f",
+      "nom": "robe",
+      "prix": "1000",
+      "image": "C:\\fakepath\\carteidentite.jpg",
+      "stock": "50",
+      "categorie": "robe",
+      "description": "lddldldldlllddldldldlllddldldldlllddldldldlllddldldldlllddldldldlllddldldldlllddldldldlllddldldldlllddldldldlllddldldldll"
+    }
+  ]
 }
