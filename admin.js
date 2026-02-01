@@ -55,3 +55,17 @@ const getProduits = async () => {
   }
 };
 getProduits();
+
+const contProduits = document.getElementById('contProduits');
+const contCommandes = document.getElementById('contCommandes');
+const btnCommandes = document.getElementById('btnCommandes');
+const btnProduits = document.getElementById('btnProduits');
+btnCommandes.addEventListener('click', () => {
+  contProduits.classList.add('hidden');
+  contCommandes.classList.remove('hidden');
+});
+
+btnProduits.addEventListener('click', () => {
+  contCommandes.classList.add('hidden');
+  contProduits.classList.remove('hidden');
+});

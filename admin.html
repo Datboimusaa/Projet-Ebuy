@@ -15,35 +15,27 @@
         <span>Produit ajouté avec succès !</span>
       </div>
     </div>
-    <div class="max-w-6xl rounded-2xl mx-auto w-full flex shadow-lg border border-gray-200 min-h-[80vh] bg-white text-black">
+    <div class="max-w-6xl rounded-2xl min-h-screen mx-auto w-full flex shadow-lg border border-gray-200 bg-white text-black">
       <div class="w-60 p-4 border-r border-gray-200 flex flex-col gap-7 items-center">
         <div>
-          <h2 class="font-bold mb-4 text-3xl">Ebuy Admin</h2>
+          <h2 class="font-bold mb-4 mt-4 text-3xl">Ebuy Admin</h2>
           <hr />
         </div>
         <div class="flex flex-col items-center gap-3">
           <ul class="flex flex-col items-center">
             <li class="p-2 rounded text-xl">
-              <button class="btn btn-dash btn-success w-40">Produits</button>
+              <button id="btnProduits" class="btn btn-dash btn-success w-40">Produits</button>
             </li>
             <li class="p-2 rounded text-xl">
-              <button class="btn btn-dash btn-success w-40">Commandes</button>
-            </li>
-            <li class="p-2 rounded text-xl">
-              <button class="btn btn-dash btn-success w-40">Vendeurs</button>
-            </li>
-            <li class="p-2 rounded text-xl">
-              <button class="btn btn-dash btn-success w-40">Utilisateurs</button>
+              <button id="btnCommandes" class="btn btn-dash btn-success w-40">Commandes</button>
             </li>
           </ul>
         </div>
       </div>
-
-      <div class="flex-1 p-8 flex flex-col bg-admin-bg">
+      <div id="contProduits" class="flex-1 p-8 flex flex-col bg-admin-bg">
         <h1 class="text-3xl font-bold mb-6">Gestion projet</h1>
         <div class="w-full mx-auto max-w-4xl p-3 rounded-md border-t items-center flex flex-col gap-3 border-gray-100 shadow-md bg-white mt-4">
           <h1>Ajouter un nouveau produit</h1>
-          o
           <form id="formProduit" class="flex flex-col items-center">
             <div class="flex gap-4 mt-3">
               <input type="text" id="nom" placeholder="nom du produit" class="input input-bordered w-70" />
@@ -77,6 +69,7 @@
           </div>
         </div>
       </div>
+      <div id="contCommandes" class="hidden bg-admin-bg flex-1">les Commandes</div>
     </div>
     <script src="admin.js"></script>
   </body>
